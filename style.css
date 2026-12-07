@@ -44,7 +44,7 @@ header{
 }
 .navbar{ display:flex; align-items:center; justify-content:space-between; padding:18px 32px; max-width:1140px; margin:0 auto; }
 .brand{ display:flex; align-items:center; gap:8px; font-family:'Fraunces', serif; font-size:20px; font-weight:600;}
-.brand-logo{ height:38px; width:auto; object-fit:contain; display:block; }
+.brand-logo{ height:58px; width:auto; object-fit:contain; display:block; }
 nav ul{ list-style:none; display:flex; gap:34px; }
 nav a{ font-size:14px; text-transform:uppercase; letter-spacing:0.08em; font-family:'IBM Plex Mono', monospace; position:relative; padding-bottom:4px; }
 nav a::after{ content:""; position:absolute; left:0; bottom:0; width:0; height:1px; background:var(--burgundy); transition:width .3s ease; }
